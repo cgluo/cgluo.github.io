@@ -40,6 +40,11 @@
     "assets/environments/kleine_nordschleife_1975/track.glb.part00.bin": "16c7f43ebed8",
     "assets/environments/kleine_nordschleife_1975/track.glb.part01.bin": "42f85b8531b0",
     "assets/environments/kleine_nordschleife_1975/track.glb.part02.bin": "d69735a79f80",
+    "assets/environments/monte_carlo_rally/track.glb.part00.bin": "3c43da0dbd23",
+    "assets/environments/monte_carlo_rally/track.glb.part01.bin": "aabc4b206e36",
+    "assets/environments/monte_carlo_rally/track.glb.part02.bin": "e887aa59e061",
+    "assets/environments/monte_carlo_rally/track.glb.part03.bin": "a571b8fdc230",
+    "assets/environments/monte_carlo_rally/track.glb.part04.bin": "d951835e80ab",
     "assets/environments/nurburgring_gp_2016/track.glb.part00.bin": "490927054e1e",
     "assets/environments/nurburgring_gp_2016/track.glb.part01.bin": "9ab503aa2cd7",
     "assets/environments/nurburgring_gp_2016/track.glb.part02.bin": "0207802113fc",
@@ -188,6 +193,31 @@
         {
           "path": "assets/environments/kleine_nordschleife_1975/track.glb.part02.bin",
           "size": 2201492
+        }
+      ]
+    },
+    "assets/environments/monte_carlo_rally/track.glb": {
+      "totalBytes": 39980760,
+      "parts": [
+        {
+          "path": "assets/environments/monte_carlo_rally/track.glb.part00.bin",
+          "size": 8388608
+        },
+        {
+          "path": "assets/environments/monte_carlo_rally/track.glb.part01.bin",
+          "size": 8388608
+        },
+        {
+          "path": "assets/environments/monte_carlo_rally/track.glb.part02.bin",
+          "size": 8388608
+        },
+        {
+          "path": "assets/environments/monte_carlo_rally/track.glb.part03.bin",
+          "size": 8388608
+        },
+        {
+          "path": "assets/environments/monte_carlo_rally/track.glb.part04.bin",
+          "size": 6426328
         }
       ]
     },
