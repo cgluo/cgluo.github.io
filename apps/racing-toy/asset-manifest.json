@@ -20,6 +20,8 @@
     "assets/cars/porsche_919/model.glb": "a33b44f396ba",
     "assets/cars/rs_4_avant_competition_plus_2023/model.glb": "68f5cbc671cf",
     "assets/cars/top_fuel_dragster/model.glb": "a4bba1d07908",
+    "assets/environments/burnout_revenge_central_route/track.glb.part00.bin": "5ab6dfd731a0",
+    "assets/environments/burnout_revenge_central_route/track.glb.part01.bin": "181f047d0be9",
     "assets/environments/burnout_revenge_white_mountain/track.glb.part00.bin": "d19eb1b94cd0",
     "assets/environments/burnout_revenge_white_mountain/track.glb.part01.bin": "72b76eb53677",
     "assets/environments/chamonix_alps/track.glb.part00.bin": "18a2d751bc8b",
@@ -108,6 +110,19 @@
         {
           "path": "assets/cars/mersedes-benz_g63_amg/model.glb.part01.bin",
           "size": 1853932
+        }
+      ]
+    },
+    "assets/environments/burnout_revenge_central_route/track.glb": {
+      "totalBytes": 10765552,
+      "parts": [
+        {
+          "path": "assets/environments/burnout_revenge_central_route/track.glb.part00.bin",
+          "size": 8388608
+        },
+        {
+          "path": "assets/environments/burnout_revenge_central_route/track.glb.part01.bin",
+          "size": 2376944
         }
       ]
     },
