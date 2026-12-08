@@ -205,10 +205,6 @@ import{B as Oe,T as ta,a as Ht,b as Os,c as Ae,L as zs,d as Je,F as gt,M as ce,V
           </div>
 
           <div class="driving-top-right">
-            <button class="drive-top-btn" id="btn-ghost" type="button" aria-label="隐身穿障" aria-pressed="false" title="穿过墙和路锥">
-              <span class="drive-top-icon">👻</span>
-              <span class="drive-top-label">隐身</span>
-            </button>
             <button class="drive-top-btn" id="btn-camera-view" type="button" aria-label="切换视角" title="切换近景/远景">
               <span class="drive-top-icon">📷</span>
               <span class="drive-top-label" id="camera-view-label">标准</span>
@@ -241,10 +237,16 @@ import{B as Oe,T as ta,a as Ht,b as Os,c as Ae,L as zs,d as Je,F as gt,M as ce,V
               <span class="pedal-arrow">▼</span>
               <span class="pedal-label">刹车/倒车</span>
             </button>
-            <button class="pedal-btn throttle-btn" id="btn-throttle" type="button" aria-label="油门前进">
-              <span class="pedal-arrow">▲</span>
-              <span class="pedal-label">加速</span>
-            </button>
+            <div class="throttle-stack">
+              <button class="drive-top-btn ghost-drive-btn" id="btn-ghost" type="button" aria-label="隐身穿障" aria-pressed="false" title="穿过墙和路锥">
+                <span class="drive-top-icon">👻</span>
+                <span class="drive-top-label">隐身</span>
+              </button>
+              <button class="pedal-btn throttle-btn" id="btn-throttle" type="button" aria-label="油门前进">
+                <span class="pedal-arrow">▲</span>
+                <span class="pedal-label">加速</span>
+              </button>
+            </div>
           </div>
         </footer>
         <div class="key-legend" id="key-legend" aria-hidden="true">
