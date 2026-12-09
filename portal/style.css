@@ -24,6 +24,65 @@ body {
     var(--bg);
 }
 
+.gate {
+  display: grid;
+  align-content: center;
+  gap: 14px;
+  width: min(420px, calc(100% - 32px));
+  min-height: 100vh;
+  margin: 0 auto;
+}
+
+.gate[hidden] {
+  display: none;
+}
+
+.gate-title {
+  margin: 0;
+  font-size: clamp(32px, 5vw, 44px);
+  letter-spacing: -0.04em;
+}
+
+.gate-field input,
+.gate button {
+  width: 100%;
+  height: 44px;
+  border-radius: 12px;
+  font: inherit;
+}
+
+.gate-field input {
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.gate-field input:focus {
+  outline: 2px solid rgba(143, 208, 255, 0.45);
+  outline-offset: 2px;
+}
+
+.gate button {
+  border: 0;
+  color: #071018;
+  background: var(--accent);
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.gate button:hover,
+.gate button:focus-visible {
+  filter: brightness(1.05);
+}
+
+.gate-error {
+  margin: 0;
+  color: #ffb4b4;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
 .page {
   width: min(1120px, calc(100% - 32px));
   margin: 0 auto;

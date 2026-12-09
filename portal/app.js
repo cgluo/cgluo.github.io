@@ -1,3 +1,140 @@
+const ACCESS_DIGEST = "ba95873e70ce8f4beb9a6e7b64bd2316";
+const ACCESS_FLAG = "portal-open";
+
+const MD5_SHIFT = [
+  7, 12, 17, 22, 7, 12, 17, 22, 7, 12, 17, 22, 7, 12, 17, 22,
+  5, 9, 14, 20, 5, 9, 14, 20, 5, 9, 14, 20, 5, 9, 14, 20,
+  4, 11, 16, 23, 4, 11, 16, 23, 4, 11, 16, 23, 4, 11, 16, 23,
+  6, 10, 15, 21, 6, 10, 15, 21, 6, 10, 15, 21, 6, 10, 15, 21,
+];
+
+const MD5_K = [
+  0xd76aa478, 0xe8c7b756, 0x242070db, 0xc1bdceee, 0xf57c0faf, 0x4787c62a, 0xa8304613, 0xfd469501,
+  0x698098d8, 0x8b44f7af, 0xffff5bb1, 0x895cd7be, 0x6b901122, 0xfd987193, 0xa679438e, 0x49b40821,
+  0xf61e2562, 0xc040b340, 0x265e5a51, 0xe9b6c7aa, 0xd62f105d, 0x02441453, 0xd8a1e681, 0xe7d3fbc8,
+  0x21e1cde6, 0xc33707d6, 0xf4d50d87, 0x455a14ed, 0xa9e3e905, 0xfcefa3f8, 0x676f02d9, 0x8d2a4c8a,
+  0xfffa3942, 0x8771f681, 0x6d9d6122, 0xfde5380c, 0xa4beea44, 0x4bdecfa9, 0xf6bb4b60, 0xbebfbc70,
+  0x289b7ec6, 0xeaa127fa, 0xd4ef3085, 0x04881d05, 0xd9d4d039, 0xe6db99e5, 0x1fa27cf8, 0xc4ac5665,
+  0xf4292244, 0x432aff97, 0xab9423a7, 0xfc93a039, 0x655b59c3, 0x8f0ccc92, 0xffeff47d, 0x85845dd1,
+  0x6fa87e4f, 0xfe2ce6e0, 0xa3014314, 0x4e0811a1, 0xf7537e82, 0xbd3af235, 0x2ad7d2bb, 0xeb86d391,
+];
+
+function md5(message) {
+  const bytes = new TextEncoder().encode(message);
+  const bitLength = bytes.length * 8;
+  const paddedLength = (((bytes.length + 8) >>> 6) + 1) * 64;
+  const padded = new Uint8Array(paddedLength);
+  padded.set(bytes);
+  padded[bytes.length] = 0x80;
+  const view = new DataView(padded.buffer);
+  view.setUint32(paddedLength - 8, bitLength >>> 0, true);
+  view.setUint32(paddedLength - 4, Math.floor(bitLength / 0x100000000), true);
+
+  let a0 = 0x67452301;
+  let b0 = 0xefcdab89;
+  let c0 = 0x98badcfe;
+  let d0 = 0x10325476;
+
+  for (let offset = 0; offset < paddedLength; offset += 64) {
+    const words = new Uint32Array(16);
+    for (let index = 0; index < 16; index += 1) {
+      words[index] = view.getUint32(offset + index * 4, true);
+    }
+
+    let a = a0;
+    let b = b0;
+    let c = c0;
+    let d = d0;
+
+    for (let index = 0; index < 64; index += 1) {
+      let mixed = 0;
+      let source = 0;
+      if (index < 16) {
+        mixed = (b & c) | (~b & d);
+        source = index;
+      } else if (index < 32) {
+        mixed = (d & b) | (~d & c);
+        source = (5 * index + 1) % 16;
+      } else if (index < 48) {
+        mixed = b ^ c ^ d;
+        source = (3 * index + 5) % 16;
+      } else {
+        mixed = c ^ (b | ~d);
+        source = (7 * index) % 16;
+      }
+
+      const sum = (mixed + a + MD5_K[index] + words[source]) >>> 0;
+      const shift = MD5_SHIFT[index];
+      const rotated = ((sum << shift) | (sum >>> (32 - shift))) >>> 0;
+      a = d;
+      d = c;
+      c = b;
+      b = (b + rotated) >>> 0;
+    }
+
+    a0 = (a0 + a) >>> 0;
+    b0 = (b0 + b) >>> 0;
+    c0 = (c0 + c) >>> 0;
+    d0 = (d0 + d) >>> 0;
+  }
+
+  const digest = new DataView(new ArrayBuffer(16));
+  digest.setUint32(0, a0, true);
+  digest.setUint32(4, b0, true);
+  digest.setUint32(8, c0, true);
+  digest.setUint32(12, d0, true);
+  return [...new Uint8Array(digest.buffer)].map((byte) => byte.toString(16).padStart(2, "0")).join("");
+}
+
+function readUnlocked() {
+  try {
+    return sessionStorage.getItem(ACCESS_FLAG) === "1";
+  } catch {
+    return false;
+  }
+}
+
+function rememberUnlocked() {
+  try {
+    sessionStorage.setItem(ACCESS_FLAG, "1");
+  } catch {
+    // 存储不可用时，本次打开仍可进入。
+  }
+}
+
+function revealPage() {
+  document.body.classList.add("unlocked");
+  document.getElementById("gate").hidden = true;
+  document.getElementById("page").hidden = false;
+  load();
+}
+
+function setupGate() {
+  if (readUnlocked()) {
+    revealPage();
+    return;
+  }
+
+  const form = document.getElementById("gate");
+  const input = document.getElementById("gate-code");
+  const error = document.getElementById("gate-error");
+
+  input.addEventListener("input", () => {
+    error.hidden = true;
+  });
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    if (md5(input.value) !== ACCESS_DIGEST) {
+      error.hidden = false;
+      input.select();
+      return;
+    }
+    rememberUnlocked();
+    revealPage();
+  });
+}
+
 const state = {
   apps: [],
   query: "",
@@ -267,9 +404,9 @@ els.search.addEventListener("input", () => {
 });
 
 window.addEventListener("pageshow", (event) => {
-  if (event.persisted) {
+  if (event.persisted && readUnlocked()) {
     load();
   }
 });
 
-load();
+setupGate();

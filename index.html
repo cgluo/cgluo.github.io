@@ -4,10 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>作品集</title>
-  <link rel="stylesheet" href="portal/style.css?v=26">
+  <link rel="stylesheet" href="portal/style.css?v=27">
 </head>
 <body>
-  <div class="page">
+  <form class="gate" id="gate" autocomplete="off">
+    <h1 class="gate-title">访问码</h1>
+    <label class="gate-field">
+      <span class="sr-only">访问码</span>
+      <input id="gate-code" type="password" placeholder="输入访问码" autocomplete="off" autofocus>
+    </label>
+    <button type="submit">进入</button>
+    <p class="gate-error" id="gate-error" role="alert" hidden>访问码不正确</p>
+  </form>
+
+  <div class="page" id="page" hidden>
     <header class="hero">
       <p class="eyebrow" id="count" hidden></p>
       <h1 id="site-title">加载中</h1>
@@ -31,6 +41,6 @@
       <p>把构建产物放到 <code>apps/&lt;目录&gt;/</code>，并在 <code>apps.json</code> 里登记 <code>folder</code> 与 <code>name</code>。</p>
     </footer>
   </div>
-  <script type="module" src="portal/app.js?v=26"></script>
+  <script type="module" src="portal/app.js?v=27"></script>
 </body>
 </html>
