@@ -1,0 +1,600 @@
+{
+  "heads": [
+    {
+      "id": "head",
+      "label": "经典方块",
+      "url": "assets/avatar/heads/head.mesh"
+    },
+    {
+      "id": "headA",
+      "label": "头型 A",
+      "url": "assets/avatar/heads/headA.mesh"
+    },
+    {
+      "id": "headB",
+      "label": "头型 B",
+      "url": "assets/avatar/heads/headB.mesh"
+    },
+    {
+      "id": "headC",
+      "label": "头型 C",
+      "url": "assets/avatar/heads/headC.mesh"
+    },
+    {
+      "id": "headD",
+      "label": "头型 D",
+      "url": "assets/avatar/heads/headD.mesh"
+    },
+    {
+      "id": "headE",
+      "label": "头型 E",
+      "url": "assets/avatar/heads/headE.mesh"
+    },
+    {
+      "id": "headF",
+      "label": "头型 F",
+      "url": "assets/avatar/heads/headF.mesh"
+    },
+    {
+      "id": "headG",
+      "label": "头型 G",
+      "url": "assets/avatar/heads/headG.mesh"
+    },
+    {
+      "id": "headH",
+      "label": "头型 H",
+      "url": "assets/avatar/heads/headH.mesh"
+    },
+    {
+      "id": "headI",
+      "label": "头型 I",
+      "url": "assets/avatar/heads/headI.mesh"
+    },
+    {
+      "id": "headJ",
+      "label": "头型 J",
+      "url": "assets/avatar/heads/headJ.mesh"
+    },
+    {
+      "id": "headK",
+      "label": "头型 K",
+      "url": "assets/avatar/heads/headK.mesh"
+    },
+    {
+      "id": "headL",
+      "label": "头型 L",
+      "url": "assets/avatar/heads/headL.mesh"
+    },
+    {
+      "id": "headM",
+      "label": "头型 M",
+      "url": "assets/avatar/heads/headM.mesh"
+    },
+    {
+      "id": "headN",
+      "label": "头型 N",
+      "url": "assets/avatar/heads/headN.mesh"
+    },
+    {
+      "id": "headO",
+      "label": "头型 O",
+      "url": "assets/avatar/heads/headO.mesh"
+    },
+    {
+      "id": "headP",
+      "label": "头型 P",
+      "url": "assets/avatar/heads/headP.mesh"
+    }
+  ],
+  "faces": [
+    {
+      "id": "127959433",
+      "label": "Beast Mode",
+      "url": "assets/avatar/textures/faces/beast-mode-127959433.png"
+    },
+    {
+      "id": "209712379",
+      "label": "Blizzard Beast Mode",
+      "url": "assets/avatar/textures/faces/blizzard-beast-mode-209712379.png"
+    },
+    {
+      "id": "330393309",
+      "label": "Blue Bubble Trouble",
+      "url": "assets/avatar/textures/faces/blue-bubble-trouble-330393309.png"
+    },
+    {
+      "id": "121946959",
+      "label": "Bombo Face",
+      "url": "assets/avatar/textures/faces/bombo-face-121946959.png"
+    },
+    {
+      "id": "19264782",
+      "label": "Bubble Trouble",
+      "url": "assets/avatar/textures/faces/bubble-trouble-19264782.png"
+    },
+    {
+      "id": "7074780",
+      "label": "Check It",
+      "url": "assets/avatar/textures/faces/check-it-7074780.png"
+    },
+    {
+      "id": "7074749",
+      "label": "Chill",
+      "url": "assets/avatar/textures/faces/chill-7074749.png"
+    },
+    {
+      "id": "7076096",
+      "label": "Chubs",
+      "url": "assets/avatar/textures/faces/chubs-7076096.png"
+    },
+    {
+      "id": "7046286",
+      "label": "Classic Goof",
+      "url": "assets/avatar/textures/faces/classic-goof-7046286.png"
+    },
+    {
+      "id": "7074827",
+      "label": "Classic Vampire",
+      "url": "assets/avatar/textures/faces/classic-vampire-7074827.png"
+    },
+    {
+      "id": "323188972",
+      "label": "Desert Commando",
+      "url": "assets/avatar/textures/faces/desert-commando-323188972.png"
+    },
+    {
+      "id": "7074882",
+      "label": "Drool",
+      "url": "assets/avatar/textures/faces/drool-7074882.png"
+    },
+    {
+      "id": "42070872",
+      "label": "Epic Face",
+      "url": "assets/avatar/textures/faces/epic-face-42070872.png"
+    },
+    {
+      "id": "417334857",
+      "label": "Existential Angst",
+      "url": "assets/avatar/textures/faces/existential-angst-417334857.png"
+    },
+    {
+      "id": "629947734",
+      "label": "Eyes of Azurewrath",
+      "url": "assets/avatar/textures/faces/eyes-of-azurewrath-629947734.png"
+    },
+    {
+      "id": "49493144",
+      "label": "Eyes of Crimsonwrath",
+      "url": "assets/avatar/textures/faces/eyes-of-crimsonwrath-49493144.png"
+    },
+    {
+      "id": "508398801",
+      "label": "Eyes of Emeraldwrath",
+      "url": "assets/avatar/textures/faces/eyes-of-emeraldwrath-508398801.png"
+    },
+    {
+      "id": "30394593",
+      "label": "Facepalm",
+      "url": "assets/avatar/textures/faces/facepalm-30394593.png"
+    },
+    {
+      "id": "7075130",
+      "label": "Fang",
+      "url": "assets/avatar/textures/faces/fang-7075130.png"
+    },
+    {
+      "id": "7074972",
+      "label": "Fearless",
+      "url": "assets/avatar/textures/faces/fearless-7074972.png"
+    },
+    {
+      "id": "7075459",
+      "label": "Flat",
+      "url": "assets/avatar/textures/faces/flat-7075459.png"
+    },
+    {
+      "id": "7074712",
+      "label": "Glee",
+      "url": "assets/avatar/textures/faces/glee-7074712.png"
+    },
+    {
+      "id": "380753459",
+      "label": "Green Bubble Trouble",
+      "url": "assets/avatar/textures/faces/green-bubble-trouble-380753459.png"
+    },
+    {
+      "id": "398676207",
+      "label": "Green Glowing Eyes",
+      "url": "assets/avatar/textures/faces/green-glowing-eyes-398676207.png"
+    },
+    {
+      "id": "629936597",
+      "label": "Green Whatchoo",
+      "url": "assets/avatar/textures/faces/green-whatchoo-629936597.png"
+    },
+    {
+      "id": "405704563",
+      "label": "Gritty Bombo Face",
+      "url": "assets/avatar/textures/faces/gritty-bombo-face-405704563.png"
+    },
+    {
+      "id": "7076053",
+      "label": "Hmmm",
+      "url": "assets/avatar/textures/faces/hmmm-7076053.png"
+    },
+    {
+      "id": "16678109",
+      "label": "Jungle Commando",
+      "url": "assets/avatar/textures/faces/jungle-commando-16678109.png"
+    },
+    {
+      "id": "26424652",
+      "label": "Know-It-All Grin",
+      "url": "assets/avatar/textures/faces/know-it-all-grin-26424652.png"
+    },
+    {
+      "id": "7075492",
+      "label": "Lazy Eye",
+      "url": "assets/avatar/textures/faces/lazy-eye-7075492.png"
+    },
+    {
+      "id": "7046277",
+      "label": "O.o",
+      "url": "assets/avatar/textures/faces/o-o-7046277.png"
+    },
+    {
+      "id": "21024598",
+      "label": "Optimist",
+      "url": "assets/avatar/textures/faces/optimist-21024598.png"
+    },
+    {
+      "id": "23310996",
+      "label": "Paintball Enthusiast",
+      "url": "assets/avatar/textures/faces/paintball-enthusiast-23310996.png"
+    },
+    {
+      "id": "19382647",
+      "label": "Pieface Jellyfreckles",
+      "url": "assets/avatar/textures/faces/pieface-jellyfreckles-19382647.png"
+    },
+    {
+      "id": "2606174048",
+      "label": "Poisonous Beast Mode",
+      "url": "assets/avatar/textures/faces/poisonous-beast-mode-2606174048.png"
+    },
+    {
+      "id": "362047189",
+      "label": "Purple Bubble Trouble",
+      "url": "assets/avatar/textures/faces/purple-bubble-trouble-362047189.png"
+    },
+    {
+      "id": "2225757922",
+      "label": "Radioactive Beast Mode",
+      "url": "assets/avatar/textures/faces/radioactive-beast-mode-2225757922.png"
+    },
+    {
+      "id": "7076211",
+      "label": "RAWR",
+      "url": "assets/avatar/textures/faces/rawr-7076211.png"
+    },
+    {
+      "id": "16722374",
+      "label": "Red Fang",
+      "url": "assets/avatar/textures/faces/red-fang-16722374.png"
+    },
+    {
+      "id": "179693472",
+      "label": "Red Glowing Eyes",
+      "url": "assets/avatar/textures/faces/red-glowing-eyes-179693472.png"
+    },
+    {
+      "id": "66329788",
+      "label": "Red RAWR",
+      "url": "assets/avatar/textures/faces/red-rawr-66329788.png"
+    },
+    {
+      "id": "629930519",
+      "label": "Red Tango",
+      "url": "assets/avatar/textures/faces/red-tango-629930519.png"
+    },
+    {
+      "id": "129900258",
+      "label": "ROBLOX Madness Face",
+      "url": "assets/avatar/textures/faces/roblox-madness-face-129900258.png"
+    },
+    {
+      "id": "7131308",
+      "label": "Sad Zombie",
+      "url": "assets/avatar/textures/faces/sad-zombie-7131308.png"
+    },
+    {
+      "id": "629925953",
+      "label": "Shhh",
+      "url": "assets/avatar/textures/faces/shhh-629925953.png"
+    },
+    {
+      "id": "144080495",
+      "label": "Smile",
+      "url": "assets/avatar/textures/faces/smile-144080495.png"
+    },
+    {
+      "id": "18151722",
+      "label": "Smile Bracket",
+      "url": "assets/avatar/textures/faces/smile-bracket-18151722.png"
+    },
+    {
+      "id": "19396549",
+      "label": "Snowman Face",
+      "url": "assets/avatar/textures/faces/snowman-face-19396549.png"
+    },
+    {
+      "id": "19627641",
+      "label": "Toothless",
+      "url": "assets/avatar/textures/faces/toothless-19627641.png"
+    },
+    {
+      "id": "7075412",
+      "label": "Toothy Grin",
+      "url": "assets/avatar/textures/faces/toothy-grin-7075412.png"
+    },
+    {
+      "id": "7074932",
+      "label": "Uh Oh",
+      "url": "assets/avatar/textures/faces/uh-oh-7074932.png"
+    },
+    {
+      "id": "362047042",
+      "label": "Violet Fang",
+      "url": "assets/avatar/textures/faces/violet-fang-362047042.png"
+    },
+    {
+      "id": "7075077",
+      "label": "Whatchoo Talkin Bout",
+      "url": "assets/avatar/textures/faces/whatchoo-talkin-bout-7075077.png"
+    },
+    {
+      "id": "7074856",
+      "label": "Winky",
+      "url": "assets/avatar/textures/faces/winky-7074856.png"
+    },
+    {
+      "id": "416830979",
+      "label": "Yellow Glowing Eyes",
+      "url": "assets/avatar/textures/faces/yellow-glowing-eyes-416830979.png"
+    },
+    {
+      "id": "26018945",
+      "label": "Yum",
+      "url": "assets/avatar/textures/faces/yum-26018945.png"
+    },
+    {
+      "id": "16413448",
+      "label": "zOMG Hat Selling",
+      "url": "assets/avatar/textures/faces/zomg-hat-selling-16413448.png"
+    }
+  ],
+  "shirts": [
+    {
+      "id": "10448623299",
+      "label": "Black on Orange RBLX",
+      "url": "assets/avatar/textures/shirts/black-on-orange-rblx-10448623299.png"
+    },
+    {
+      "id": "10448634534",
+      "label": "Black on White RBLX",
+      "url": "assets/avatar/textures/shirts/black-on-white-rblx-10448634534.png"
+    },
+    {
+      "id": "238566369",
+      "label": "Blame John",
+      "url": "assets/avatar/textures/shirts/blame-john-238566369.png"
+    },
+    {
+      "id": "9125479111",
+      "label": "Blue Hoodie",
+      "url": "assets/avatar/textures/shirts/blue-hoodie-9125479111.png"
+    },
+    {
+      "id": "12235715527",
+      "label": "Green on Black RBLX",
+      "url": "assets/avatar/textures/shirts/green-on-black-rblx-12235715527.png"
+    },
+    {
+      "id": "129425151",
+      "label": "I LOVE ROBLOX",
+      "url": "assets/avatar/textures/shirts/i-love-roblox-129425151.png"
+    },
+    {
+      "id": "144076357",
+      "label": "Noob Shirt",
+      "url": "assets/avatar/textures/shirts/noob-shirt-144076357.png"
+    },
+    {
+      "id": "4635638509",
+      "label": "RBX Skater",
+      "url": "assets/avatar/textures/shirts/rbx-skater-4635638509.png"
+    },
+    {
+      "id": "12426919044",
+      "label": "Red Hoodie",
+      "url": "assets/avatar/textures/shirts/red-hoodie-12426919044.png"
+    },
+    {
+      "id": "7659487308",
+      "label": "SFOTH Shirt",
+      "url": "assets/avatar/textures/shirts/sfoth-shirt-7659487308.png"
+    },
+    {
+      "id": "10900957022",
+      "label": "Stickmasterluke Black",
+      "url": "assets/avatar/textures/shirts/stickmasterluke-black-10900957022.png"
+    },
+    {
+      "id": "5743422360",
+      "label": "Stickmasterluke Blue",
+      "url": "assets/avatar/textures/shirts/stickmasterluke-blue-5743422360.png"
+    },
+    {
+      "id": "10900915619",
+      "label": "Stickmasterluke Gold",
+      "url": "assets/avatar/textures/shirts/stickmasterluke-gold-10900915619.png"
+    },
+    {
+      "id": "802296541",
+      "label": "Stickmasterluke Green",
+      "url": "assets/avatar/textures/shirts/stickmasterluke-green-802296541.png"
+    },
+    {
+      "id": "10900878593",
+      "label": "Stickmasterluke Maroon",
+      "url": "assets/avatar/textures/shirts/stickmasterluke-maroon-10900878593.png"
+    },
+    {
+      "id": "192523243",
+      "label": "Stickmasterluke Red",
+      "url": "assets/avatar/textures/shirts/stickmasterluke-red-192523243.png"
+    },
+    {
+      "id": "752746453",
+      "label": "Suit 1",
+      "url": "assets/avatar/textures/shirts/suit-1-752746453.png"
+    },
+    {
+      "id": "425297204",
+      "label": "Suit 2",
+      "url": "assets/avatar/textures/shirts/suit-2-425297204.png"
+    },
+    {
+      "id": "242186685",
+      "label": "Suit 3",
+      "url": "assets/avatar/textures/shirts/suit-3-242186685.png"
+    },
+    {
+      "id": "8193079909",
+      "label": "Suit 4",
+      "url": "assets/avatar/textures/shirts/suit-4-8193079909.png"
+    },
+    {
+      "id": "10920055077",
+      "label": "Supa Dupa Fly",
+      "url": "assets/avatar/textures/shirts/supa-dupa-fly-10920055077.png"
+    },
+    {
+      "id": "107512942",
+      "label": "Swag",
+      "url": "assets/avatar/textures/shirts/swag-107512942.png"
+    },
+    {
+      "id": "7248002463",
+      "label": "Telamon Robe Shirt",
+      "url": "assets/avatar/textures/shirts/telamon-robe-shirt-7248002463.png"
+    },
+    {
+      "id": "198380047",
+      "label": "White Hoodie",
+      "url": "assets/avatar/textures/shirts/white-hoodie-198380047.png"
+    },
+    {
+      "id": "13979547136",
+      "label": "White on Black RBLX",
+      "url": "assets/avatar/textures/shirts/white-on-black-rblx-13979547136.png"
+    },
+    {
+      "id": "10448629142",
+      "label": "White on Green RBLX",
+      "url": "assets/avatar/textures/shirts/white-on-green-rblx-10448629142.png"
+    },
+    {
+      "id": "10535859939",
+      "label": "White on Red RBLX",
+      "url": "assets/avatar/textures/shirts/white-on-red-rblx-10535859939.png"
+    }
+  ],
+  "pants": [
+    {
+      "id": "13728234131",
+      "label": "Epic Face Pants",
+      "url": "assets/avatar/textures/pants/epic-face-pants-13728234131.png"
+    },
+    {
+      "id": "65160698",
+      "label": "Green Skater Jeans",
+      "url": "assets/avatar/textures/pants/green-skater-jeans-65160698.png"
+    },
+    {
+      "id": "8360625527",
+      "label": "Heart Boxers",
+      "url": "assets/avatar/textures/pants/heart-boxers-8360625527.png"
+    },
+    {
+      "id": "14764019020",
+      "label": "Jeans 1",
+      "url": "assets/avatar/textures/pants/jeans-1-14764019020.png"
+    },
+    {
+      "id": "4985299794",
+      "label": "Jeans 2",
+      "url": "assets/avatar/textures/pants/jeans-2-4985299794.png"
+    },
+    {
+      "id": "144076759",
+      "label": "Noob Jeans",
+      "url": "assets/avatar/textures/pants/noob-jeans-144076759.png"
+    },
+    {
+      "id": "12755996751",
+      "label": "OG Khakis",
+      "url": "assets/avatar/textures/pants/og-khakis-12755996751.png"
+    },
+    {
+      "id": "17101796662",
+      "label": "Red Skater Jeans",
+      "url": "assets/avatar/textures/pants/red-skater-jeans-17101796662.png"
+    },
+    {
+      "id": "10928880068",
+      "label": "Ripped Jeans",
+      "url": "assets/avatar/textures/pants/ripped-jeans-10928880068.png"
+    },
+    {
+      "id": "9351032442",
+      "label": "SFOTH Pants",
+      "url": "assets/avatar/textures/pants/sfoth-pants-9351032442.png"
+    },
+    {
+      "id": "2739122647",
+      "label": "Suit Pants 1",
+      "url": "assets/avatar/textures/pants/suit-pants-1-2739122647.png"
+    },
+    {
+      "id": "6811847121",
+      "label": "Suit Pants 2",
+      "url": "assets/avatar/textures/pants/suit-pants-2-6811847121.png"
+    },
+    {
+      "id": "5234004329",
+      "label": "Suit Pants 3",
+      "url": "assets/avatar/textures/pants/suit-pants-3-5234004329.png"
+    },
+    {
+      "id": "3487839792",
+      "label": "Suit Pants 4",
+      "url": "assets/avatar/textures/pants/suit-pants-4-3487839792.png"
+    },
+    {
+      "id": "3699598158",
+      "label": "Telamon Robe Pants",
+      "url": "assets/avatar/textures/pants/telamon-robe-pants-3699598158.png"
+    },
+    {
+      "id": "182601093",
+      "label": "Telamon Swim Trunks",
+      "url": "assets/avatar/textures/pants/telamon-swim-trunks-182601093.png"
+    },
+    {
+      "id": "3476233681",
+      "label": "Toxic Dummy",
+      "url": "assets/avatar/textures/pants/toxic-dummy-3476233681.png"
+    }
+  ]
+}
