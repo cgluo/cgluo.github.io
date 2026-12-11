@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0284c7"/>
+      <stop offset="0.48" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#ffe4e6"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="520" cy="64" r="28" fill="#fde68a"/>
+  <g fill="#ffffff" opacity="0.9">
+    <ellipse cx="120" cy="78" rx="36" ry="16"/>
+    <ellipse cx="148" cy="74" rx="22" ry="14"/>
+    <ellipse cx="250" cy="58" rx="28" ry="12"/>
+  </g>
+  <rect x="0" y="250" width="640" height="110" fill="#4ade80"/>
+  <rect x="70" y="214" width="150" height="18" rx="4" fill="#334155"/>
+  <rect x="210" y="196" width="120" height="16" rx="4" fill="#38bdf8"/>
+  <rect x="320" y="176" width="110" height="16" rx="4" fill="#f472b6"/>
+  <rect x="430" y="168" width="140" height="18" rx="4" fill="#facc15"/>
+  <g fill="#ef4444">
+    <rect x="118" y="196" width="18" height="18" rx="2"/>
+    <rect x="168" y="196" width="18" height="18" rx="2"/>
+  </g>
+  <circle cx="250" cy="188" r="10" fill="#f8fafc" stroke="#0f172a" stroke-width="2"/>
+  <rect x="292" y="150" width="8" height="46" fill="#1e293b"/>
+  <rect x="300" y="156" width="22" height="14" fill="#fde047"/>
+  <g>
+    <rect x="455" y="132" width="10" height="36" fill="#1e293b"/>
+    <rect x="545" y="132" width="10" height="36" fill="#1e293b"/>
+    <rect x="455" y="132" width="100" height="16" fill="#fb7185"/>
+    <text x="505" y="145" text-anchor="middle" font-size="11" font-family="sans-serif" font-weight="700" fill="#fff">终点</text>
+  </g>
+  <g fill="#fde047">
+    <polygon points="300,78 304,90 316,90 306,98 310,110 300,102 290,110 294,98 284,90 296,90"/>
+    <polygon points="390,96 393,106 404,106 395,112 398,122 390,116 382,122 385,112 376,106 387,106"/>
+  </g>
+  <g fill="#fb7185" opacity="0.95">
+    <circle cx="488" cy="78" r="3"/>
+    <circle cx="530" cy="48" r="4"/>
+    <circle cx="560" cy="86" r="3"/>
+    <circle cx="508" cy="40" r="2.5"/>
+  </g>
+</svg>
