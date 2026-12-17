@@ -1,0 +1,264 @@
+{
+  "version": 1,
+  "assets": {
+    "models/racingtoy/1975_porsche_911_930_turbo/model.glb.part00.bin": "78d6e975bb8f596874ff4cd42592fd767b2d415f82dbc3d14c6b1ed3a72ff223",
+    "models/racingtoy/1975_porsche_911_930_turbo/model.glb.part01.bin": "4481b84de75df6a11c5538d4283ad91e338b805f0526b69b38cc55cd87c49cb7",
+    "models/racingtoy/1975_porsche_911_930_turbo/model.glb.part02.bin": "611777fe96760854774436d03b83fed521b7d2d14dbfec6cbab8f0a9b5087dee",
+    "models/racingtoy/1998_mercedes-benz_clk_lm/model.glb": "6dfca37d97be47225f42e7939b707f23a2336903203f1953e1a6d786c7061ba6",
+    "models/racingtoy/2004_maserati_mc12_stradale/model.glb.part00.bin": "3bf52f03a98ba8663e64e9499956d85c5ce76ce5202ec758c43001b90bc90a82",
+    "models/racingtoy/2004_maserati_mc12_stradale/model.glb.part01.bin": "13cece8e723ff2a7cf598ce1b2b565044c92dd2b9a9113d7124ec407ac1e7292",
+    "models/racingtoy/2011_koenigsegg_agera/model.glb.part00.bin": "e73ff71869d5bc5e870611ea340533a654015f0698b3dc2052874188d3a1a40e",
+    "models/racingtoy/2011_koenigsegg_agera/model.glb.part01.bin": "fca71ac303828a5eaa4276fe4065826a5610670f91d97866292fa94058f9cebd",
+    "models/racingtoy/2023_koenigsegg_jesko_attack/model.glb.part00.bin": "a1f5eb18865f993597ef2914e589184ebbb818da3a3cd9a9fa689402beb202df",
+    "models/racingtoy/2023_koenigsegg_jesko_attack/model.glb.part01.bin": "d972ba4d21a9909a7138edfd793c7a68e0993568b7e5f0e4d1f913fe725de2f4",
+    "models/racingtoy/2023_koenigsegg_jesko_attack/model.glb.part02.bin": "1d6ff0566006f964531caf6bee7a48e9fcbd4b610736a46ec9083b08d91e69e8",
+    "models/racingtoy/2024_porsche_992_gt3_r/model.glb.part00.bin": "fe0419e487b1a7ff00d235867416ac5a4d679aee02fae330e3609518b89abc11",
+    "models/racingtoy/2024_porsche_992_gt3_r/model.glb.part01.bin": "75730ed21e41a7cbb4db3a170b061c4cb9a5aacfb59ce52b52f25f0af34fda7f",
+    "models/racingtoy/2024_porsche_992_gt3_r/model.glb.part02.bin": "d96e345cd517dc2c86bce33a4ee6cd1f6b6fd5e52144e816853f47aa6cf24b9c",
+    "models/racingtoy/2024_porsche_992_gt3_r/model.glb.part03.bin": "8f69661b9882ef7f6382a29800363a72df4f3491660e3562168cec83b8e4d16a",
+    "models/racingtoy/2024_porsche_992_gt3_r/model.glb.part04.bin": "78492a07fcda96e76dbbae99cac16fb22bff3a8a28e6faaa9d4cb24804dcb2f1",
+    "models/racingtoy/audi_rs_e-tron_gt/model.glb.part00.bin": "1b9aae2fc12c1e72703163278c125ffd5aff3857158773764edc9b484570bb02",
+    "models/racingtoy/audi_rs_e-tron_gt/model.glb.part01.bin": "60fd2e7644e70fd108409f65c1783cdd2f4d18117e2ff740f2b57409ce21b308",
+    "models/racingtoy/audi_rs_e-tron_gt/model.glb.part02.bin": "d27ce0eea83f2ddb7d063c6f87181c72bb6c40f2a160438a40c37ede40671f7a",
+    "models/racingtoy/audi_rs_e-tron_gt/model.glb.part03.bin": "45778964dd1b6e27c7696efb7dc85385aae8a67c1c48da00c4b5a5c7a5bd8379",
+    "models/racingtoy/bmw_m4_f82/model.glb.part00.bin": "a1e03860cab9690f397c711cf0ec207406c10ed5d9c35631cddb44f158ab8ba2",
+    "models/racingtoy/bmw_m4_f82/model.glb.part01.bin": "d039a160b4e3fad38eb341e0657ac64ef3cf571a1518d9f0315884a196cf508d",
+    "models/racingtoy/bmw_m4_f82/model.glb.part02.bin": "bdc4cf56b45dc91c6e06c443fb77e0037981382460c118e3e982086131f4687d",
+    "models/racingtoy/lamborghini_aventador_svj_sdc/model.glb.part00.bin": "6e65b28bcafbb8764d545334a08846b96eee753cb227f02fd7e402adad1dfcf3",
+    "models/racingtoy/lamborghini_aventador_svj_sdc/model.glb.part01.bin": "2ebd158316b2dd263da5eb946e0ab69747e030997cd6815e7accf79ae8b3dbda",
+    "models/racingtoy/lamborghini_aventador_svj_sdc/model.glb.part02.bin": "f82e52d9a93e32867ef0ef74a87ac473f10a1cf0f1a7563a611388030048b339",
+    "models/racingtoy/mersedes-benz_g63_amg/model.glb.part00.bin": "4ab39488e042b9c46b797d1b8cad773b042fb96b2d22501a08ae4fd4d6be6796",
+    "models/racingtoy/mersedes-benz_g63_amg/model.glb.part01.bin": "a3bcc844f2f7c94b920f6af03c649401ccb9f6a89f28d82efdb3a6fde3dedc79",
+    "models/racingtoy/mersedes-benz_g63_amg/model.glb.part02.bin": "2331485e5f74965652aaa194a82559469d72666f947e841a86c61a2919e6e6a0",
+    "models/racingtoy/mersedes-benz_g63_amg/model.glb.part03.bin": "cd44802fa4ca84f08282929a13d3fdf1dba982a125879e2e52c1f3d26387c74b",
+    "models/racingtoy/mersedes-benz_g63_amg/model.glb.part04.bin": "b1de3124dea095951f2c89b308b0e9adbd0d0338e900f3c93aaefce0effada7e",
+    "models/racingtoy/nissan_skyline_gtr_r35/model.glb.part00.bin": "f6143fdf4a1ed783731c6bd3a3aca01e9945ff2a658365311402cdf641e18e6d",
+    "models/racingtoy/nissan_skyline_gtr_r35/model.glb.part01.bin": "7255a53769c61b310c422665120a80798300f95cb92454ce2d2558f08d09395d",
+    "models/racingtoy/nissan_skyline_gtr_r35/model.glb.part02.bin": "d3b36214c6af21f39c87f1bf68f8d772c8996fcb862c36f16a7434999b459746",
+    "models/racingtoy/porsche_919/model.glb": "20a83ac0ff595bec1224d31cfb187bd09692f6fc5b35a7343a0dd638905ce695",
+    "models/racingtoy/rs_4_avant_competition_plus_2023/model.glb.part00.bin": "1717b01c3ec56cf56fcb10e8b32063929de4a93ae01b9d9845800f76b32fe259",
+    "models/racingtoy/rs_4_avant_competition_plus_2023/model.glb.part01.bin": "e51350f82aa0e65eeaa10ecbd5c6dd2eec00e81a24fa33a8dd0bde25a5b6cf59",
+    "models/racingtoy/rs_4_avant_competition_plus_2023/model.glb.part02.bin": "16ad5a9fc640645b2fa67b5a751701ab5c161436ca3cc01c96b407bad5827b00",
+    "models/racingtoy/rs_4_avant_competition_plus_2023/model.glb.part03.bin": "123faf1448e19cf745fd235763c7ac759578498e69ea9aef07e1220222e9c857",
+    "models/racingtoy/top_fuel_dragster/model.glb.part00.bin": "2f0be4d396beb815f3ca5ae63f64a33fb556290e7decc2c04d3a58aced198db2",
+    "models/racingtoy/top_fuel_dragster/model.glb.part01.bin": "741ddde0dd07baba19a2c2bcbb073fa733e67403218276ecf9a7230f750966a3"
+  },
+  "chunks": {
+    "models/racingtoy/1975_porsche_911_930_turbo/model.glb": {
+      "totalBytes": 21970656,
+      "parts": [
+        {
+          "path": "models/racingtoy/1975_porsche_911_930_turbo/model.glb.part00.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/1975_porsche_911_930_turbo/model.glb.part01.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/1975_porsche_911_930_turbo/model.glb.part02.bin",
+          "size": 5193440
+        }
+      ]
+    },
+    "models/racingtoy/2004_maserati_mc12_stradale/model.glb": {
+      "totalBytes": 14637428,
+      "parts": [
+        {
+          "path": "models/racingtoy/2004_maserati_mc12_stradale/model.glb.part00.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/2004_maserati_mc12_stradale/model.glb.part01.bin",
+          "size": 6248820
+        }
+      ]
+    },
+    "models/racingtoy/2011_koenigsegg_agera/model.glb": {
+      "totalBytes": 13885896,
+      "parts": [
+        {
+          "path": "models/racingtoy/2011_koenigsegg_agera/model.glb.part00.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/2011_koenigsegg_agera/model.glb.part01.bin",
+          "size": 5497288
+        }
+      ]
+    },
+    "models/racingtoy/2023_koenigsegg_jesko_attack/model.glb": {
+      "totalBytes": 21572488,
+      "parts": [
+        {
+          "path": "models/racingtoy/2023_koenigsegg_jesko_attack/model.glb.part00.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/2023_koenigsegg_jesko_attack/model.glb.part01.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/2023_koenigsegg_jesko_attack/model.glb.part02.bin",
+          "size": 4795272
+        }
+      ]
+    },
+    "models/racingtoy/2024_porsche_992_gt3_r/model.glb": {
+      "totalBytes": 37183872,
+      "parts": [
+        {
+          "path": "models/racingtoy/2024_porsche_992_gt3_r/model.glb.part00.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/2024_porsche_992_gt3_r/model.glb.part01.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/2024_porsche_992_gt3_r/model.glb.part02.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/2024_porsche_992_gt3_r/model.glb.part03.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/2024_porsche_992_gt3_r/model.glb.part04.bin",
+          "size": 3629440
+        }
+      ]
+    },
+    "models/racingtoy/audi_rs_e-tron_gt/model.glb": {
+      "totalBytes": 30251504,
+      "parts": [
+        {
+          "path": "models/racingtoy/audi_rs_e-tron_gt/model.glb.part00.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/audi_rs_e-tron_gt/model.glb.part01.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/audi_rs_e-tron_gt/model.glb.part02.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/audi_rs_e-tron_gt/model.glb.part03.bin",
+          "size": 5085680
+        }
+      ]
+    },
+    "models/racingtoy/bmw_m4_f82/model.glb": {
+      "totalBytes": 23708756,
+      "parts": [
+        {
+          "path": "models/racingtoy/bmw_m4_f82/model.glb.part00.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/bmw_m4_f82/model.glb.part01.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/bmw_m4_f82/model.glb.part02.bin",
+          "size": 6931540
+        }
+      ]
+    },
+    "models/racingtoy/lamborghini_aventador_svj_sdc/model.glb": {
+      "totalBytes": 18861340,
+      "parts": [
+        {
+          "path": "models/racingtoy/lamborghini_aventador_svj_sdc/model.glb.part00.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/lamborghini_aventador_svj_sdc/model.glb.part01.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/lamborghini_aventador_svj_sdc/model.glb.part02.bin",
+          "size": 2084124
+        }
+      ]
+    },
+    "models/racingtoy/mersedes-benz_g63_amg/model.glb": {
+      "totalBytes": 40845144,
+      "parts": [
+        {
+          "path": "models/racingtoy/mersedes-benz_g63_amg/model.glb.part00.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/mersedes-benz_g63_amg/model.glb.part01.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/mersedes-benz_g63_amg/model.glb.part02.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/mersedes-benz_g63_amg/model.glb.part03.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/mersedes-benz_g63_amg/model.glb.part04.bin",
+          "size": 7290712
+        }
+      ]
+    },
+    "models/racingtoy/nissan_skyline_gtr_r35/model.glb": {
+      "totalBytes": 17727652,
+      "parts": [
+        {
+          "path": "models/racingtoy/nissan_skyline_gtr_r35/model.glb.part00.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/nissan_skyline_gtr_r35/model.glb.part01.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/nissan_skyline_gtr_r35/model.glb.part02.bin",
+          "size": 950436
+        }
+      ]
+    },
+    "models/racingtoy/rs_4_avant_competition_plus_2023/model.glb": {
+      "totalBytes": 33090372,
+      "parts": [
+        {
+          "path": "models/racingtoy/rs_4_avant_competition_plus_2023/model.glb.part00.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/rs_4_avant_competition_plus_2023/model.glb.part01.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/rs_4_avant_competition_plus_2023/model.glb.part02.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/rs_4_avant_competition_plus_2023/model.glb.part03.bin",
+          "size": 7924548
+        }
+      ]
+    },
+    "models/racingtoy/top_fuel_dragster/model.glb": {
+      "totalBytes": 14662808,
+      "parts": [
+        {
+          "path": "models/racingtoy/top_fuel_dragster/model.glb.part00.bin",
+          "size": 8388608
+        },
+        {
+          "path": "models/racingtoy/top_fuel_dragster/model.glb.part01.bin",
+          "size": 6274200
+        }
+      ]
+    }
+  }
+}

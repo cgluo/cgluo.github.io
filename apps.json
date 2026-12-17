@@ -26,6 +26,17 @@
       "newTab": false,
       "hidden": false,
       "version": "1.2.6"
+    },
+    {
+      "folder": "racing 2",
+      "name": "Racing 2",
+      "description": "从高山湖泊开到海岸的 24 公里山路，三辆跑车、六段赛道，支持计时与竞速",
+      "tags": ["3D", "Three.js"],
+      "cover": "icons/icon-512.png",
+      "entry": "index.html",
+      "newTab": false,
+      "hidden": false,
+      "version": "1.0.0"
     }
   ]
 }
